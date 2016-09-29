@@ -18,3 +18,15 @@ map
 to generate different map
 * Our game is now responsive to every screen
 * Some bugs are fixed
+
+###28 September
+* Transformed all sprite sheets to atlas form with .json file included
+* Added player animations for initial position, walking left & right
+* Reads last direction facing before idling left or right
+
+### 30 September
+* Added attack animations for left & right positions
+* Adjusted gravity from 500 to 700 and jump height from -350 to -300
+* Modified control keys:
+     attack is now "1" (previously left mouse click)
+     jump is now "SPACEBAR" (previously up arrow key)
