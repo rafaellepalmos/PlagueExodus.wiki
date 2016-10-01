@@ -27,12 +27,12 @@ to generate different map
 ### 30 September
 * Added attack animations for left & right positions
 * Adjusted gravity from 500 to 700 and jump height from -350 to -300
-* Modified control keys:
-     attack is now "1" (previously left mouse click)
+* Modified control keys:\n
+     attack is now "1" (previously left mouse click)]n
      jump is now "SPACEBAR" (previously up arrow key)
 
 ### 01 October
-*Added attack animation for left & right position
-*Attack animation now fully executes before idling
-*Added playerDie() for when player goes out of bounds
-*Added player respawn animation
+* Added attack animation for left & right position
+* Attack animation now fully executes before idling
+* Added playerDie() for when player goes out of bounds
+* Added player respawn animation
