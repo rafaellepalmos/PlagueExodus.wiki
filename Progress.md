@@ -27,8 +27,8 @@ to generate different map
 ### 30 September
 * Added attack animations for left & right positions
 * Adjusted gravity from 500 to 700 and jump height from -350 to -300
-* Modified control keys:\n
-     attack is now "1" (previously left mouse click)]n
+* Modified control keys:<br>
+     attack is now "1" (previously left mouse click)<br>
      jump is now "SPACEBAR" (previously up arrow key)
 
 ### 01 October
