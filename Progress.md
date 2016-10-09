@@ -36,3 +36,10 @@ to generate different map
 * Attack animation now fully executes before idling
 * Added playerDie() for when player goes out of bounds
 * Added player respawn animation
+
+### 04 October
+* Added enemy01 atlas
+* Added enemy01 AI
+* enemy01 dies when player attacks within the distance of 100 units
+* Player dies and respawns when touching enemy01
+* Added bleed effect when enemy01 dies
